@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+main div {
+
+    display: grid;
+    width: 400px;
+    height: 500px;
+    background-color: #152543;
+    border-radius: 12px;
+    border: 5px;
+    box-shadow: 0px 5px 10px;
+
+}
+
+body {
+
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: white;
+
+}
+
+h1 {
+
+    display: flex;
+    font-family:sans-serif, serif;
+    text-align: center;
+    margin-bottom: 7px;
+    margin-top: 33px;
+    font-size: 22px;
+    color: white;
+    flex-direction: column;
+    
+}
+
+input {
+
+    display: flex;
+    width: 284px;
+    height: 30px;
+    border-radius: 5px;
+    border-color: black;
+    box-shadow: 0px 3px 7px;
+    margin-top: 15px;
+    font-size: 15px;
+    flex-direction: column;
+    position: relative;
+    margin: 15px +50px;
+
+}
+
+select {
+
+    display: flex;
+    width: 288px;
+    height: 33px;
+    border-radius: 5px;
+    box-shadow: 0px 3px 7px;
+    margin-top: 15px;
+    font-size: 15px;
+    flex-direction: column;
+    position: relative;
+    margin: auto +50px;
+    font-style: normal;
+
+}
+
+button {
+
+    display: flex;
+    padding: 7px;
+    width: 100px;
+    height: 33px;
+    border-radius: 5px;
+    box-shadow: 0px 3px 7px;
+    margin-top: 10px;
+    flex-direction: column;
+    position: relative;
+    margin: 15px +145px;
+    font-family: serif, sans-serif;
+    font-size: 15px;
+
+}
+
+button:hover {
+
+    color: white;
+    background-color:#152543;
+
+}
+
+p#alimentação, 
+p#transporte, 
+p#lazer, 
+p#outros,
+p#total {
+    
+    display: flex;
+    padding: 7px;
+    margin: 2px auto 2px;
+    width: 277px;
+    height: 20px;
+    box-shadow: 0px 3px 7px;
+    border-radius: 5px;
+    background-color: white;
+    flex-direction: column;
+    justify-self: baseline;
+    font-style:italic;
+    font-family: serif, sans-serif;
+
+}
+
+footer p {
+    
+    display: flex;
+    font-style: italic;
+    position: relative;
+    margin-top: +750px;
+    margin-left: -245px;
+
+}
+
+footer h4 {
+
+    display: flex;
+    font-family: serif, sans-serif;
+    font-style: normal;
+    color: #152543;
+    position: relative;
+    margin-left: -245px;
+
+}
+
+img {
+
+    display: flex;
+    position: relative;
+    margin-top: +15px;
+    margin-left: -260px;
+
+}
+
+a {
+
+    display: flex;
+    position: relative;
+    margin-left: -250px;
+
+}
